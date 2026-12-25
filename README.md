@@ -1,6 +1,6 @@
 # Cuidem el Raval
 
-El joc arriba aviat!
+[Juga-hi ara!](https://tamaravanderdoes.com/cuidem-el-raval/)
 
 © 2026 Tamara van der Does. All rights reserved.
 
